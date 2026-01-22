@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "server.js",
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/ask",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/style.css",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/script.js",
+      "dest": "/server.js"
+    },
+    {
+      "src": "/",
+      "dest": "/server.js"
+    }
+  ]
+}

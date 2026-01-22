@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ClassSaathi AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📘 ClassSaathi AI</h1>
+    <p>Instant classroom support for teachers</p>
+
+    <label>Class</label>
+    <input type="text" id="class" placeholder="e.g. Class 3">
+
+    <label>Subject</label>
+    <input type="text" id="subject" placeholder="e.g. Maths">
+
+    <label>Classroom Problem</label>
+    <textarea id="problem" placeholder="Describe the problem..."></textarea>
+
+    <label>Time Left (minutes)</label>
+    <input type="number" id="time" placeholder="e.g. 10">
+
+    <button onclick="getHelp()">Get Help Now</button>
+
+    <div id="output" class="output"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
